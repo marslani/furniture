@@ -1,0 +1,33 @@
+.users-container {
+  animation: fadeIn 0.3s ease;
+}
+
+.users-header {
+  margin-bottom: 30px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.users-header h2 {
+  color: var(--accent-gold);
+  margin: 0 0 15px 0;
+}
+
+.users-stats {
+  display: flex;
+  gap: 20px;
+}
+
+.users-stats .stat {
+  color: var(--text-light);
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .users-stats {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

@@ -1,0 +1,43 @@
+.settings-container {
+  padding: 20px;
+}
+
+.settings-form {
+  max-width: 600px;
+}
+
+.settings-form .form-group {
+  margin-bottom: 15px;
+}
+
+.settings-form .form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.settings-form .form-group input[type="text"],
+.settings-form .form-group select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+}
+
+.settings-form .checkbox-group {
+  display: flex;
+  align-items: center;
+}
+
+.btn-primary {
+  background-color: var(--accent-gold);
+  border: none;
+  padding: 10px 20px;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}

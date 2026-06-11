@@ -1,0 +1,36 @@
+.analytics-chart-container {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+  animation: slideUp 0.3s ease;
+}
+
+.chart-title {
+  color: var(--accent-gold);
+  font-size: 1.2rem;
+  margin: 0 0 20px 0;
+  font-weight: 600;
+}
+
+.chart-wrapper {
+  position: relative;
+  width: 100%;
+  min-height: 300px;
+}
+
+@media (max-width: 768px) {
+  .analytics-chart-container {
+    padding: 16px;
+  }
+
+  .chart-title {
+    font-size: 1rem;
+  }
+
+  .chart-wrapper {
+    min-height: 200px;
+  }
+}

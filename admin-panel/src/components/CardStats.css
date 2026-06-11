@@ -1,0 +1,76 @@
+.stats-card {
+  padding: 20px;
+  border-radius: 12px;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  transition: all 0.3s ease;
+  /* cursor set only when clickable */
+  class: glass-card;
+}
+
+.stats-card.clickable {
+  cursor: pointer;
+}
+
+.stats-card.clickable:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* non-clickable cards maintain subtle hover for visual consistency */
+
+.stats-icon {
+  font-size: 2.5rem;
+  background: rgba(212, 175, 55, 0.1);
+  width: 70px;
+  height: 70px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stats-content {
+  flex: 1;
+}
+
+.stats-label {
+  color: var(--text-light);
+  font-size: 0.9rem;
+  margin: 0 0 8px 0;
+  font-weight: 500;
+}
+
+.stats-value {
+  color: var(--text-primary);
+  font-size: 1.8rem;
+  margin: 0;
+  font-weight: 700;
+}
+
+.stats-trend {
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-top: 8px;
+  display: inline-block;
+}
+
+.stats-trend.positive {
+  color: var(--success);
+}
+
+.stats-trend.negative {
+  color: var(--danger);
+}
+
+.stats-card-gold .stats-icon {
+  background: rgba(212, 175, 55, 0.15);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.stats-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+}
