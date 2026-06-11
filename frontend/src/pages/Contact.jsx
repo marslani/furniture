@@ -83,12 +83,12 @@ function Contact() {
 
         <div className="contact-info">
           <div className="info-block">
-            <h3>📍 Location</h3>
+            <h3>🗺️  Location</h3>
             <p>Faisalabad<br />Faisalabad</p>
           </div>
 
           <div className="info-block">
-            <h3>📞 Phone</h3>
+            <h3>📞  Phone</h3>
             <p>(+92) 123 456789</p>
           </div>
 
